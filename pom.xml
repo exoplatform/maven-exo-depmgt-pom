@@ -8,7 +8,7 @@
     <relativePath />
   </parent>
   <artifactId>maven-exo-depmgt-pom</artifactId>
-  <version>27.x-SNAPSHOT</version>
+  <version>27.x-devx-SNAPSHOT</version>
   <packaging>pom</packaging>
   <name>eXo PLF:: eXo Platform Dependency Management POM</name>
   <description>Provides version of third parties artifacts to use in eXo platform projects</description>
@@ -27,7 +27,7 @@
     <!-- **************************************** -->
     <!-- Dependencies Versions                    -->
     <!-- **************************************** -->
-    <io.meeds.distribution.version>8.0.x-SNAPSHOT</io.meeds.distribution.version>
+    <io.meeds.distribution.version>8.0.x-devx-SNAPSHOT</io.meeds.distribution.version>
 
     <commons-collections4.version>4.5.0</commons-collections4.version>
     <rome.version>1.18.0</rome.version>
