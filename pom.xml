@@ -29,15 +29,16 @@
     <!-- **************************************** -->
     <io.meeds.distribution.version>7.3.x-maintenance-SNAPSHOT</io.meeds.distribution.version>
 
-    <commons-collections4.version>4.4</commons-collections4.version>
+    <commons-collections4.version>4.5.0</commons-collections4.version>
     <rome.version>1.18.0</rome.version>
     <javax.jcr.version>1.0</javax.jcr.version>
     <javax.rmi.version>1.0.6.Final</javax.rmi.version>
     <org.apache.jackrabbit.version>1.6.5</org.apache.jackrabbit.version>
     <org.apache.lucene.version>3.6.2</org.apache.lucene.version>
     <org.apache.pdfbox.version>2.0.24</org.apache.pdfbox.version>
-    <org.apache.poi.version>5.2.2</org.apache.poi.version>
-    <org.apache.tika.version>1.28.4</org.apache.tika.version>
+    <org.apache.jempbox.version>1.8.16</org.apache.jempbox.version>
+    <org.apache.poi.version>5.5.1</org.apache.poi.version>
+    <org.apache.tika.version>3.4.0</org.apache.tika.version>
     <org.apache.ws.commons.version>1.0.1</org.apache.ws.commons.version>
     <org.icepdf.version>5.1.1</org.icepdf.version>
     <org.jboss.jboss-commons.version>2.2.22.GA</org.jboss.jboss-commons.version>
@@ -142,6 +143,11 @@
         <version>${org.apache.pdfbox.version}</version>
       </dependency>
       <dependency>
+        <groupId>org.apache.pdfbox</groupId>
+        <artifactId>jempbox</artifactId>
+        <version>${org.apache.jempbox.version}</version>
+      </dependency>
+      <dependency>
         <groupId>org.apache.poi</groupId>
         <artifactId>poi-ooxml-full</artifactId>
         <version>${org.apache.poi.version}</version>
@@ -151,6 +157,11 @@
             <artifactId>log4j-api</artifactId>
           </exclusion>
         </exclusions>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.poi</groupId>
+        <artifactId>poi-scratchpad</artifactId>
+        <version>${org.apache.poi.version}</version>
       </dependency>
       <dependency>
         <groupId>org.apache.ws.commons</groupId>
@@ -164,46 +175,38 @@
       </dependency>
       <dependency>
         <groupId>org.apache.tika</groupId>
-        <artifactId>tika-parsers</artifactId>
+        <artifactId>tika-parser-xml-module</artifactId>
         <version>${org.apache.tika.version}</version>
-        <exclusions>
-          <exclusion>
-            <groupId>jakarta.ws.rs</groupId>
-            <artifactId>jakarta.ws.rs-api</artifactId>
-          </exclusion>
-          <exclusion>
-            <artifactId>commons-logging</artifactId>
-            <groupId>commons-logging</groupId>
-          </exclusion>
-          <exclusion>
-            <artifactId>jaxb-runtime</artifactId>
-            <groupId>org.glassfish.jaxb</groupId>
-          </exclusion>
-          <exclusion>
-            <artifactId>jackson-annotations</artifactId>
-            <groupId>com.fasterxml.jackson.core</groupId>
-          </exclusion>
-          <exclusion>
-            <artifactId>woodstox-core</artifactId>
-            <groupId>com.fasterxml.woodstox</groupId>
-          </exclusion>
-          <exclusion>
-            <artifactId>asm</artifactId>
-            <groupId>org.ow2.asm</groupId>
-          </exclusion>
-          <exclusion>
-            <artifactId>jackson-databind</artifactId>
-            <groupId>com.fasterxml.jackson.core</groupId>
-          </exclusion>
-          <exclusion>
-            <artifactId>gson</artifactId>
-            <groupId>com.google.code.gson</groupId>
-          </exclusion>
-          <exclusion>
-            <artifactId>jackson-core</artifactId>
-            <groupId>com.fasterxml.jackson.core</groupId>
-          </exclusion>
-        </exclusions>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.tika</groupId>
+        <artifactId>tika-parser-microsoft-module</artifactId>
+        <version>${org.apache.tika.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.tika</groupId>
+        <artifactId>tika-parser-miscoffice-module</artifactId>
+        <version>${org.apache.tika.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.tika</groupId>
+        <artifactId>tika-parser-image-module</artifactId>
+        <version>${org.apache.tika.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.tika</groupId>
+        <artifactId>tika-parser-code-module</artifactId>
+        <version>${org.apache.tika.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.tika</groupId>
+        <artifactId>tika-parser-audiovideo-module</artifactId>
+        <version>${org.apache.tika.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.tika</groupId>
+        <artifactId>tika-parser-text-module</artifactId>
+        <version>${org.apache.tika.version}</version>
       </dependency>
       <dependency>
         <groupId>org.htmlparser</groupId>
